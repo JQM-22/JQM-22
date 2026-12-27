@@ -7,13 +7,13 @@ Building a new professional path in software development through 42's project-ba
 After more than 25 years of professional experience in digital production and technical workflows, I'm developing a deeper understanding of programming, software engineering and problem-solving.
 
 <details> 
-<summary>🇪🇸 Ver versión en castellano\</summary>
+<summary>🇪🇸 Ver versión en castellano<summary>
 
 Construyendo una nueva trayectoria profesional en desarrollo de software mediante el modelo de aprendizaje basado en proyectos de 42.
 
 Después de más de 25 años de experiencia profesional en producción digital y flujos de trabajo técnicos, estoy profundizando en programación, ingeniería de software y resolución de problemas.
 
-</details>
+<details>
 
 ---
 
@@ -26,7 +26,7 @@ Después de más de 25 años de experiencia profesional en producción digital y
 - Problem-solving through project-based learning.
 
 <details>
-<summary>🇪🇸 Ver versión en castellano\</summary>
+<summary>🇪🇸 Ver versión en castellano<summary>
 
 - Programación en C y fundamentos del software.
 - Algoritmos y estructuras de datos.
@@ -34,7 +34,7 @@ Después de más de 25 años de experiencia profesional en producción digital y
 - Entornos Unix/Linux y Git.
 - Resolución de problemas mediante aprendizaje basado en proyectos.
 
-</details>
+<details>
 
 ## LEARNING JOURNEY
 
@@ -45,7 +45,7 @@ A progressive collection of programming projects, exercises and technical challe
 [Explore my 42 repository →](https://github.com/JQM-22/42)
 
 <details>
-<summary>🇪🇸 Ver versión en castellano\</summary>
+<summary>🇪🇸 Ver versión en castellano<summary>
 
 **42 Málaga — Common Core**
 
@@ -53,7 +53,7 @@ Una colección progresiva de proyectos de programación, ejercicios y retos téc
 
 [Explorar mi repositorio 42 →](https://github.com/JQM-22/42)
 
-</details>
+<details>
 
 ## PROFESSIONAL BACKGROUND
 
@@ -62,13 +62,13 @@ Una colección progresiva de proyectos de programación, ejercicios y retos téc
 - Experience in technical workflows, problem-solving and digital production.
 
 <details>
-\<summary>🇪🇸 Ver versión en castellano\</summary>
+<summary>🇪🇸 Ver versión en castellano<summary>
 
 - Más de 25 años de experiencia profesional en producción digital.
 - Fundador de Q3D ArchViz Studio.
 - Experiencia en flujos de trabajo técnicos, resolución de problemas y producción digital.
 
-</details>
+<details>
 
 ## TECHNOLOGIES
 
@@ -81,7 +81,7 @@ Una colección progresiva de proyectos de programación, ejercicios y retos téc
 `TypeScript` `JavaScript` `React` `SQL`
 
 <details>
-<summary>🇪🇸 Ver versión en castellano\</summary>
+<summary>🇪🇸 Ver versión en castellano<summary>
 
 **En aprendizaje actualmente**
 
@@ -91,7 +91,7 @@ Una colección progresiva de proyectos de programación, ejercicios y retos téc
 
 `TypeScript` `JavaScript` `React` `SQL`
 
-</details>
+<details>
 
 ## CONNECT
 
@@ -99,4 +99,4 @@ Una colección progresiva de proyectos de programación, ejercicios y retos téc
 
 ---
 
-\<sub>Continuous learning. Practical development. Engineering mindset.\</sub>
+<sub>Continuous learning. Practical development. Engineering mindset.<sub>
