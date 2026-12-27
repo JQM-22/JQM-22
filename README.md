@@ -95,7 +95,7 @@ Una colección progresiva de proyectos de programación, ejercicios y retos téc
 
 ## CONNECT
 
-[GitHub](https://github.com/JQM-22) · [LinkedIn](YOUR_LINKEDIN_URL)
+[GitHub](https://github.com/JQM-22) · [LinkedIn](www.linkedin.com/in/jose-quintana-q3d)
 
 ---
 
