@@ -1,4 +1,4 @@
-# José Quintana
+# Jose Quintana
 
 **Software Development Student · 42 Málaga**
 
